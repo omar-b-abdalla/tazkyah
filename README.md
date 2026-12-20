@@ -252,15 +252,15 @@ The application uses MongoDB with the following main models:
 
 This project was developed by Team 12 for Course SWE 363 at KFUPM University. Our team members are as follows:
 
-**Oukba Bouketir**
+**Oukba**
 
-**Marwan Khayat**
+**Marwan**
 
-**Hassan Alhassan**
+**Hassan**
 
 **Omar Abdalla**
 
-**Husain Al Thagafi**
+**Husain**
 
 We collaborated to build this project.
 
